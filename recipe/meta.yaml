@@ -3,7 +3,7 @@
 
 package:
   name: r-ggupset
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e87a0a2052a148f466e6eae7da969332a36cfe73724e90329f77de08181c7322
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
